@@ -1,0 +1,23 @@
+{
+  "name": "Excelupload",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap/cds": "^9",
+    "csv-parser": "^3.2.0"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-exceluploadapp": "cds watch --open exceluploadapp/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/exceluploadapp"
+  ]
+}

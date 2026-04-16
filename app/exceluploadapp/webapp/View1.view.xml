@@ -1,0 +1,20 @@
+<mvc:View
+    controllerName="uploadui.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" 
+    xmlns:unified="sap.ui.unified">
+
+    <VBox id="Vbox" class="sapUiSmallMargin">
+
+        <unified:FileUploader
+            id="fileUploader"
+            width="100%" />
+
+        <Button
+            id ="Button"
+            text="Upload File"
+            press="onUpload" />
+
+    </VBox>
+
+</mvc:View>
